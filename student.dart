@@ -6,11 +6,11 @@ class Student extends Person {
   String _secretKey = "01";
 
   Student(
-    super.name,
-    super.cityOfOrigin,
-    super.age,
-    super.height,
+    String name,
+    String cityOfOrigin,
+    int age,
+    int height,
     this.batch,
     this.level,
-  );
+  ) : super(name, cityOfOrigin, age, height);
 }
